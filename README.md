@@ -13,3 +13,4 @@ Hello guys, I'm **Pengfei Qin**. I received a Master of Science degree from the 
 ## 📝 Papers
 
 - [DGAT: Dynamic Gaussian Attenuate Transformer for Remote Sensing Image Change Captioning](https://ieeexplore.ieee.org/document/11289563)
+- [Attentive Fusion and Guided Evolution for Remote Sensing Image Change Captioning](https://ieeexplore.ieee.org/document/11811824)
